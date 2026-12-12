@@ -1010,7 +1010,7 @@ async def cmd_on(message: Message):
     conn.commit()
     conn.close()
     await message.reply(
-        f"✅ <b>Табло қосылды!</b>\nБаслаўшы: {mention(message.from_user.id, message.from_user.full_name)}"
+        f"Ассалаўма әлейкум! Мен <b>Муса Бекимбетов</b> жаратқан <b>Супер есаплаўшы ботпан</b>.\n\n✅ <b>Табло қосылды!</b>\nБаслаўшы: {mention(message.from_user.id, message.from_user.full_name)}"
     )
 
 
